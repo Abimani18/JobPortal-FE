@@ -8,7 +8,7 @@ import About from "../componants/aboutUs"
 import Footer from "../componants/footer";
 import ScrollTop from "../componants/scrollTop";
 
-import { featuresData, questionsData, servicesData, teamData } from "../data/data";
+import { featuresData, questionsData, teamData } from "../data/data";
 import {FiFacebook, FiInstagram, FiTwitter, FiHelpCircle} from "../assets/icons/vander"
 
 export default function AboutUs(){

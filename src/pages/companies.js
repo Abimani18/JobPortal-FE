@@ -8,7 +8,6 @@ import Faq from "../componants/faq";
 import Footer from "../componants/footer";
 import ScrollTop from "../componants/scrollTop";
 
-import { jobData } from "../data/data";
 
 import {FiMapPin} from '../assets/icons/vander'
 import { jobContext } from "../App";

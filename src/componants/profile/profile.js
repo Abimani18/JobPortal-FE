@@ -214,7 +214,7 @@
 import React, { useState, useEffect, useCallback } from "react";
 import axios from "axios";
 import ResumeSection from "../ResumeSection";
-import { FaCalendarAlt, FaEdit, FaPlus, FaTrash, FaCamera, FaUser } from "react-icons/fa";
+import {  FaEdit, FaPlus, FaTrash, FaCamera } from "react-icons/fa";
 import "./profile.css";
 import Navbar from "../navbar";
 
